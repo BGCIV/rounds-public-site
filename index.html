@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rounds | Clinic Copilot</title>
+    <meta
+      name="description"
+      content="Rounds is a read-first clinic operations workspace for connector status, event activity, follow-up items, and a read-only AI copilot."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="landing-page">
+    <main class="shell">
+      <header class="site-header">
+        <a class="brand" href="./" aria-label="Rounds home">
+          <span class="brand-mark">R</span>
+          <span>Rounds</span>
+        </a>
+        <nav class="nav" aria-label="Site">
+          <a href="./privacy/">Privacy</a>
+          <a href="./support/">Support</a>
+          <a href="./terms/">Terms</a>
+        </nav>
+      </header>
+
+      <section class="landing-hero">
+        <div class="hero-copy">
+          <div class="hero-kicker">Rounds · Clinic Copilot</div>
+          <h1>Your clinic,<br />whole.</h1>
+          <p class="hero-summary">
+            Rounds brings connector status, event activity, and follow-up items into a single read-first
+            workspace. Ask the AI Copilot anything about what your clinic is doing. It reads. You decide.
+          </p>
+          <div class="cta-row">
+            <a class="button-link" href="#how-it-works">See how it works</a>
+          </div>
+          <p class="hero-footnote">
+            Built for clinic operators and healthcare administrators. Read-only. Not medical advice.
+          </p>
+        </div>
+
+        <aside class="product-stage" aria-label="Rounds product preview">
+          <div class="product-frame">
+            <div class="frame-topline">
+              <span class="mono-label">LIVE WORKSPACE</span>
+              <span class="status-pill">3 connectors healthy</span>
+            </div>
+
+            <section class="frame-panel">
+              <div class="panel-header">
+                <span>Connector health</span>
+                <span class="mono-meta">06:42 AM</span>
+              </div>
+              <div class="connector-list">
+                <div class="connector-row">
+                  <span>Stripe</span>
+                  <span class="connector-state good">healthy</span>
+                </div>
+                <div class="connector-row">
+                  <span>Notion</span>
+                  <span class="connector-state good">healthy</span>
+                </div>
+                <div class="connector-row">
+                  <span>Google Calendar</span>
+                  <span class="connector-state warn">attention</span>
+                </div>
+              </div>
+            </section>
+
+            <section class="frame-panel">
+              <div class="panel-header">
+                <span>Event activity</span>
+                <span class="mono-meta">last 15 min</span>
+              </div>
+              <ul class="event-list">
+                <li>
+                  <span class="event-time">06:18</span>
+                  <span>Calendar sync completed for front desk schedule.</span>
+                </li>
+                <li>
+                  <span class="event-time">06:26</span>
+                  <span>Payment export queued for morning reconciliation.</span>
+                </li>
+                <li>
+                  <span class="event-time">06:31</span>
+                  <span>One scheduling exception needs operator review.</span>
+                </li>
+              </ul>
+            </section>
+
+            <section class="frame-panel">
+              <div class="panel-header">
+                <span>Copilot</span>
+                <span class="mono-meta">read-only</span>
+              </div>
+              <p class="copilot-prompt">What changed overnight that needs attention before the clinic opens?</p>
+              <p class="copilot-answer">
+                One calendar connector needs review, one reconciliation job is queued, and no records were
+                modified.
+              </p>
+            </section>
+          </div>
+        </aside>
+      </section>
+
+      <div class="status-line" aria-hidden="true">
+        <span class="status-dot"></span>
+      </div>
+
+      <section class="proof-strip" aria-label="Product proof">
+        <article class="proof-card">
+          <span class="proof-value">01</span>
+          <h2>Connector health, without guesswork.</h2>
+          <p>See which systems are quiet, healthy, or drifting before the clinic day gets noisy.</p>
+        </article>
+        <article class="proof-card">
+          <span class="proof-value">02</span>
+          <h2>Event activity, in one read-first feed.</h2>
+          <p>Review the operational story of the clinic without turning your phone into another inbox.</p>
+        </article>
+        <article class="proof-card">
+          <span class="proof-value">03</span>
+          <h2>Follow-up items that stay visible.</h2>
+          <p>Keep attention on the unresolved items that actually change how the day runs.</p>
+        </article>
+      </section>
+
+      <section class="story-section" id="how-it-works">
+        <div class="section-intro">
+          <span class="section-label">How It Works</span>
+          <h2>No dashboards to configure. No reports to run.</h2>
+          <p>
+            Rounds stays connected so operators can review the clinic the way it actually moves: status,
+            activity, and follow-up in one calm surface.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-number">1</span>
+            <h3>Connect</h3>
+            <p>Rounds reads from your clinic systems and keeps the operational picture current.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">2</span>
+            <h3>Monitor</h3>
+            <p>Track connector status, event activity, and open follow-up items in a single workspace.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">3</span>
+            <h3>Ask</h3>
+            <p>Use Copilot to summarize what changed. It reads context. It does not write or take action.</p>
+          </article>
+        </div>
+      </section>
+
+      <div class="status-line" aria-hidden="true">
+        <span class="status-dot"></span>
+      </div>
+
+      <section class="trust-section">
+        <div class="section-intro narrow">
+          <span class="section-label">Trust Posture</span>
+          <h2>Built for the people running the clinic, not practicing in it.</h2>
+          <p>
+            Rounds is a read-only operational tool. The AI Copilot reads clinic activity and answers
+            questions. It cannot write, modify, or act on any system. It is not a medical device and does
+            not provide clinical or diagnostic advice.
+          </p>
+        </div>
+
+        <div class="trust-grid">
+          <article class="trust-card">
+            <h3>Read-only by design</h3>
+            <p>Copilot summarizes operational context. It does not modify records or trigger external actions.</p>
+          </article>
+          <article class="trust-card">
+            <h3>Operational, not clinical</h3>
+            <p>Rounds helps operators review the clinic day. It is not medical advice or clinical decision support.</p>
+          </article>
+          <article class="trust-card">
+            <h3>Public trust pages stay close</h3>
+            <p>
+              Privacy, support, and terms remain one click away for operators, reviewers, and anyone checking
+              the product posture.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="closing-cta">
+        <div>
+          <span class="section-label">Marketing URL</span>
+          <h2>Rounds is the calm layer above clinic complexity.</h2>
+          <p>
+            Explore the trust center and product posture used for App Store review, launch readiness, and
+            operator confidence.
+          </p>
+        </div>
+        <div class="closing-links" aria-label="Trust links">
+          <a class="button-link secondary" href="./privacy/">Privacy</a>
+          <a class="button-link secondary" href="./support/">Support</a>
+          <a class="button-link secondary" href="./terms/">Terms</a>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <span>Rounds for clinic operations.</span>
+        <nav aria-label="Footer">
+          <a href="./privacy/">Privacy</a>
+          <a href="./support/">Support</a>
+          <a href="./terms/">Terms</a>
+        </nav>
+      </footer>
+    </main>
+  </body>
+</html>

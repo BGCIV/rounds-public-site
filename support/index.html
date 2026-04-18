@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rounds Support</title>
+    <meta
+      name="description"
+      content="Rounds support guidance for operators, onboarding, and App Review troubleshooting."
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="site-header">
+        <a class="brand" href="../">
+          <span class="brand-mark">R</span>
+          <span>Rounds</span>
+        </a>
+        <nav class="nav" aria-label="Trust site">
+          <a href="../privacy/">Privacy</a>
+          <a href="../support/">Support</a>
+          <a href="../terms/">Terms</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <div class="hero-eyebrow">Support</div>
+        <h1>Support guidance for onboarding, App Review, and production use.</h1>
+        <p class="lede">
+          Rounds is currently positioned as a read-first clinic operations workspace. This page describes
+          support scope, issue-reporting guidance, and initial troubleshooting steps when sign-in, the review
+          clinic, connectors, or Copilot are not behaving as expected.
+        </p>
+      </section>
+
+      <section class="grid cols-3">
+        <article class="content-card">
+          <span class="section-label">Review</span>
+          <h2>App Review baseline</h2>
+          <p>
+            Reviewers sign in with a dedicated Clerk account and land in a preconfigured clinic workspace.
+            No third-party credentials are required for the App Review baseline.
+          </p>
+        </article>
+        <article class="content-card">
+          <span class="section-label">Connectors</span>
+          <h2>Expected review configuration</h2>
+          <p>
+            The review workspace begins with Stripe, Notion, and Google Calendar connected. Disconnecting a
+            review-managed connector should move it into Available now for reconnect.
+          </p>
+        </article>
+        <article class="content-card">
+          <span class="section-label">Copilot</span>
+          <h2>Current Copilot posture</h2>
+          <p>
+            Copilot is read-only, operations-only, and not medical advice. If it becomes unavailable, the
+            rest of the workspace should still remain usable.
+          </p>
+        </article>
+      </section>
+
+      <section class="content-stack">
+        <article class="content-card">
+          <span class="section-label">Troubleshooting</span>
+          <h2>Sign-in problems</h2>
+          <p>
+            Confirm that the review or operator account is using the correct Clerk email/password credentials.
+            If sign-in fails repeatedly, verify that the current build is pointed at the expected backend and
+            authentication environment before escalating the issue.
+          </p>
+        </article>
+
+        <article class="content-card">
+          <span class="section-label">Troubleshooting</span>
+          <h2>Review clinic not loading</h2>
+          <p>
+            The review account should resolve into <code>clinic_review_001</code>. If the workspace does not
+            load, the review tenant may need to be reset and burned in again before App Review or onboarding.
+          </p>
+        </article>
+
+        <article class="content-card">
+          <span class="section-label">Troubleshooting</span>
+          <h2>Connector state looks wrong</h2>
+          <p>
+            Compare the Home connector strip and the Config screen. For the review clinic, they should stay
+            aligned. If they drift, reconnect the affected connector and rerun the review-tenant prep path.
+          </p>
+        </article>
+
+        <article class="content-card">
+          <span class="section-label">Troubleshooting</span>
+          <h2>Copilot unavailable</h2>
+          <p>
+            If Copilot is unavailable, operators can continue using Home, Feed, and Config. Copilot should be
+            treated as an operational assistant and not as a hard dependency for core review workflows.
+          </p>
+        </article>
+
+        <article class="content-card">
+          <span class="section-label">Contact</span>
+          <h2>Submitting a support request</h2>
+          <p>
+            Support inquiries should be directed to the support contact published for the active deployment.
+            Include the clinic name, platform, and a short description of the issue so the problem can be
+            reproduced quickly.
+          </p>
+        </article>
+      </section>
+
+      <footer class="site-footer">
+        <span class="muted-note">Rounds support guidance for launch and App Review.</span>
+        <nav aria-label="Footer">
+          <a href="../">Home</a>
+          <a href="../privacy/">Privacy</a>
+          <a href="../support/">Support</a>
+          <a href="../terms/">Terms</a>
+        </nav>
+      </footer>
+    </main>
+  </body>
+</html>
